@@ -14,7 +14,7 @@ Contact me with any questions about my code or projects at [sabpdo@mit.edu](mail
 
 ## My Github Stats ##
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=sabpdo)
+![GitHub Streak](generated/streak.svg)
 
 ![Languages Used](generated/languages.svg)
 
