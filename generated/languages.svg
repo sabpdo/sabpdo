@@ -14,16 +14,16 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" width="359" height="179" rx="8"/>
 <text class="title" x="20" y="32">Most Used Languages</text>
-<rect x="20.0" y="50" width="201.4" height="9" fill="#178600"/>
-<rect x="221.4" y="50" width="60.5" height="9" fill="#3178c6"/>
-<rect x="281.9" y="50" width="14.7" height="9" fill="#3572A5"/>
-<rect x="296.6" y="50" width="13.6" height="9" fill="#663399"/>
-<rect x="310.2" y="50" width="11.9" height="9" fill="#f1e05a"/>
-<rect x="322.2" y="50" width="5.8" height="9" fill="#e34c26"/>
-<circle cx="25" cy="84" r="5" fill="#178600"/><text class="label" x="36" y="88">C# <tspan class="value">62.9%</tspan></text>
-<circle cx="190" cy="84" r="5" fill="#3178c6"/><text class="label" x="201" y="88">TypeScript <tspan class="value">18.9%</tspan></text>
-<circle cx="25" cy="110" r="5" fill="#3572A5"/><text class="label" x="36" y="114">Python <tspan class="value">4.6%</tspan></text>
-<circle cx="190" cy="110" r="5" fill="#663399"/><text class="label" x="201" y="114">CSS <tspan class="value">4.3%</tspan></text>
-<circle cx="25" cy="136" r="5" fill="#f1e05a"/><text class="label" x="36" y="140">JavaScript <tspan class="value">3.7%</tspan></text>
-<circle cx="190" cy="136" r="5" fill="#e34c26"/><text class="label" x="201" y="140">HTML <tspan class="value">1.8%</tspan></text>
+<rect x="20.0" y="50" width="177.0" height="9" fill="#178600"/>
+<rect x="197.0" y="50" width="90.0" height="9" fill="#3178c6"/>
+<rect x="287.1" y="50" width="13.8" height="9" fill="#663399"/>
+<rect x="300.9" y="50" width="12.9" height="9" fill="#3572A5"/>
+<rect x="313.8" y="50" width="10.5" height="9" fill="#f1e05a"/>
+<rect x="324.3" y="50" width="5.1" height="9" fill="#e34c26"/>
+<circle cx="25" cy="84" r="5" fill="#178600"/><text class="label" x="36" y="88">C# <tspan class="value">55.3%</tspan></text>
+<circle cx="190" cy="84" r="5" fill="#3178c6"/><text class="label" x="201" y="88">TypeScript <tspan class="value">28.1%</tspan></text>
+<circle cx="25" cy="110" r="5" fill="#663399"/><text class="label" x="36" y="114">CSS <tspan class="value">4.3%</tspan></text>
+<circle cx="190" cy="110" r="5" fill="#3572A5"/><text class="label" x="201" y="114">Python <tspan class="value">4.0%</tspan></text>
+<circle cx="25" cy="136" r="5" fill="#f1e05a"/><text class="label" x="36" y="140">JavaScript <tspan class="value">3.3%</tspan></text>
+<circle cx="190" cy="136" r="5" fill="#e34c26"/><text class="label" x="201" y="140">HTML <tspan class="value">1.6%</tspan></text>
 </svg>
