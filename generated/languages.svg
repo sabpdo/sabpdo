@@ -14,12 +14,12 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" width="359" height="179" rx="8"/>
 <text class="title" x="20" y="32">Most Used Languages</text>
-<rect x="20.0" y="50" width="176.4" height="9" fill="#178600"/>
-<rect x="196.4" y="50" width="90.5" height="9" fill="#3178c6"/>
+<rect x="20.0" y="50" width="176.3" height="9" fill="#178600"/>
+<rect x="196.3" y="50" width="90.6" height="9" fill="#3178c6"/>
 <rect x="286.9" y="50" width="14.1" height="9" fill="#663399"/>
 <rect x="301.0" y="50" width="12.8" height="9" fill="#3572A5"/>
 <rect x="313.9" y="50" width="10.5" height="9" fill="#f1e05a"/>
-<rect x="324.3" y="50" width="5.1" height="9" fill="#e34c26"/>
+<rect x="324.4" y="50" width="5.1" height="9" fill="#e34c26"/>
 <circle cx="25" cy="84" r="5" fill="#178600"/><text class="label" x="36" y="88">C# <tspan class="value">55.1%</tspan></text>
 <circle cx="190" cy="84" r="5" fill="#3178c6"/><text class="label" x="201" y="88">TypeScript <tspan class="value">28.3%</tspan></text>
 <circle cx="25" cy="110" r="5" fill="#663399"/><text class="label" x="36" y="114">CSS <tspan class="value">4.4%</tspan></text>
